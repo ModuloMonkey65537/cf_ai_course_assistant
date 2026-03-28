@@ -2,7 +2,7 @@
 
 An AI-powered study companion built on Cloudflare's agent infrastructure. Students register their courses, upload their actual course materials, and get a personalized tutor that understands exactly where they are in their coursework — explaining concepts at the right depth, deciding when to push them forward, and generating quizzes grounded in what they have already covered.
 
-<a href="https://deploy.workers.cloudflare.com/?url=https://github.com/shwaasp/course-assistant"><img src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare"/></a>
+<a href="https://deploy.workers.cloudflare.com/?url=https://github.com/ModuloMonkey65537/cf_ai_course_assistant"><img src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare"/></a>
 
 ---
 
